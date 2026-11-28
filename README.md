@@ -1,5 +1,10 @@
 # CDN 掩护下的源站定位 · 本地实验环境
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-lightgrey.svg)](#快速开始)
+[![Topics](https://img.shields.io/badge/topics-cdn%20%C2%B7%20dns%20%C2%B7%20reconnaissance%20%C2%B7%20security--lab-ff69b4.svg)](https://github.com/Bing610158/cdn-origin-lab)
+
 > 一个**授权自建、本机闭环**的网络安全教学实验：用双服务模拟"CDN 边缘网关 + 源站 Web"，
 > 演示 CDN 在网络侧掩盖源站的方式，并在历史 DNS、子域名、响应头/错误页、邮件头四条旁路渠道上复现源站痕迹识别。
 > 所有域名、IP、邮件均为虚构模拟数据，不包含任何攻击载荷，请勿用于未授权目标。
