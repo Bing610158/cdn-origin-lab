@@ -96,7 +96,9 @@ python stop_lab.py
 
 ### 2.2 配置 hosts（模拟 DNS）
 
-用管理员编辑器打开 `C:\Windows\System32\drivers\etc\hosts`，把 `hosts.sample` 内容追加进去：
+**推荐**：右键 `add_hosts.bat` → **以管理员身份运行**，自动备份、去重并写入 4 条解析；撤销运行 `add_hosts.bat /remove`。
+
+也可手动用管理员编辑器打开 `C:\Windows\System32\drivers\etc\hosts`，把 `hosts.sample` 内容追加进去：
 
 ```hosts
 127.0.0.1   lab.example
@@ -306,6 +308,7 @@ cdn-lab/
 ├── query_history.py        # 历史 DNS 查询（模拟第三方留存库）
 ├── self_check.py           # 自动自查脚本
 ├── hosts.sample            # hosts 配置样例
+├── add_hosts.bat           # Windows 一键配置 hosts（右键以管理员身份运行，/remove 回滚）
 ├── 新手通关手册.md           # 小白向使用说明与分关通关指南
 ├── CDN厂商特征速查表.md      # 主流 CDN 厂商域名/响应头/ASN 对照
 ├── origin/
